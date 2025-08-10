@@ -105,13 +105,24 @@ Budget pilote estimé à **~60 000 €**, couvrant :
 - Développement (backend, mobile, admin)  
 - Tests, installation et maintenance initiale
 
-## 8. Planning
+# 8 Gestion du projet
+Le projet sera mené selon une approche inspirée de la méthode Agile.  
+Les étapes de conception, de développement et de tests seront réalisées par itérations courtes, permettant de présenter régulièrement des versions intermédiaires au client pour validation.
+
+**Principes clés :**
+- Réunions hebdomadaires avec le client pour suivre l’avancement et ajuster les priorités.
+- Démonstrations à la fin de chaque itération pour obtenir des retours concrets.
+- Documentation mise à jour en continu pour assurer la traçabilité.
+- Livraison rapide d’un Minimum Viable Product (MVP) afin de tester la solution sur le terrain le plus tôt possible.
+
+
+## 9. Planning
 - **Conception** : 1 mois  
 - **Développement / intégration** : 2 à 3 mois  
 - **Tests & ajustements** : 1 mois  
 - **Maintenance initiale** : 6 mois
 
-## 9. Contraintes
+## 10. Contraintes
 
 ### Contraintes légales
 - RGPD (Règlement Général sur la Protection des Données) : consentement, droits d’accès / suppression  
@@ -123,7 +134,7 @@ Budget pilote estimé à **~60 000 €**, couvrant :
 - Robustesse (IP65, antivandale)  
 - Compatibilité API paiement existantes
 
-## 10. Minimum Viable Product
+## 11. Minimum Viable Product
 Le MVP inclut :
 - Visualisation des emplacements (libre / occupé)  
 - Réservation & déverrouillage via app (ou QR en secours)  
