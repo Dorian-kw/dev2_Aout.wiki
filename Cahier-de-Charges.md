@@ -97,7 +97,7 @@ Budget pilote estimé à **~60 000 €**, couvrant :
 
 ### Contraintes légales
 - RGPD : consentement, droits d’accès / suppression  
-- Paiements : conformité PCI-DSS  
+- Paiements : conformité PCI-DSS (Payment Card Industry Data Security Standard)  
 - Accessibilité : respect WCAG / PMR
 
 ### Contraintes techniques
