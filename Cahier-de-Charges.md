@@ -1,12 +1,19 @@
 # Cahier des charges
 
 ## 1. Présentation du client
-**Client fictif** : Vélocity Solutions, prestataire en solutions de mobilité douce, mandaté par la ville fictive de Cyclovia pour déployer un réseau de parkings vélo intelligents.  
-Le besoin provient de la municipalité, préoccupée par la sécurité des vélos, l’optimisation des espaces urbains et le développement de la mobilité durable.
+**Client fictif** : Vélocity Solutions est une entreprise spécialisée dans les solutions pour encourager l’utilisation du vélo en ville.
+
+Elle a été choisie par la ville fictive de Cyclovia pour installer et gérer un réseau de parkings à vélos modernes et sécurisés.
+
+La ville souhaite offrir à ses habitants un service qui facilite le stationnement des vélos, tout en limitant les risques de vol et de dégradation.
 
 ## 2. Présentation du Contexte du Projet
-La ville de Cyclovia observe une explosion de l’usage du vélo. Les stationnements sont saturés, et les vols ou dégradations se multiplient.  
-Cyclovia souhaite offrir une solution moderne, connectée et sécurisée via des parkings vélos intelligents — pour permettre la réservation, le suivi, l’accès automatisé et la gestion centralisée.
+Ces dernières années, de plus en plus d’habitants de Cyclovia se déplacent à vélo.
+
+Résultat : les places de stationnement classiques sont souvent pleines et les vols de vélos augmentent.
+Pour répondre à ce problème, la ville veut mettre en place des parkings à vélos intelligents, reliés à une application mobile.
+
+Cette solution permettra aux cyclistes de savoir en temps réel où il y a de la place, de réserver un emplacement et de sécuriser leur vélo plus facilement.
 
 ## 3. Objectifs du Projet
 L'objectif principal est d'améliorer la sécurité, l’efficacité et l’accès au stationnement vélo grâce à une solution numérique intégrée.  
