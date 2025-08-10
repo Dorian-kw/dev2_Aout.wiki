@@ -31,6 +31,17 @@ Le système doit permettre :
 - **Fournisseurs** : Matériel smart-parking, prestataires paiement  
 - **Autorités** : Collectivité (règlementation), assurances
 
+### 4.1 Profil des utilisateurs
+- **Cyclistes occasionnels** :  
+  Utilisent le service de manière ponctuelle, généralement pour se rendre dans des zones spécifiques (gares, centres commerciaux, universités).  
+  Ils recherchent un stationnement disponible rapidement et un paiement simple sans inscription complexe.
+
+- **Cyclistes abonnés** :  
+  Utilisent le service régulièrement, souvent dans le cadre de leurs trajets domicile-travail.  
+  Ils souhaitent disposer d’un emplacement garanti, d’une sécurité renforcée et d’un suivi de leur usage.
+
+Ces profils partagent un besoin commun : sécuriser leur vélo et gagner du temps, tout en profitant d’une interface simple et rapide à utiliser.
+
 ## 5. Fonctionnalités
 
 ### Gestion des places
