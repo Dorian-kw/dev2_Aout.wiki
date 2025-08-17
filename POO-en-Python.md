@@ -1,6 +1,6 @@
 # Exemple POO en Python : Mini gestionnaire de Zoo
 
-Ce petit code montre plusieurs principes de la **Programmation Orientée Objet (POO)** en Python :
+Petit code montrant plusieurs principes de la **Programmation Orientée Objet (POO)** en Python :
 
 - Classe et objet  
 - Attributs d’instance et constructeur (`__init__`)  
