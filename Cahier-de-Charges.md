@@ -1,7 +1,7 @@
 # Cahier des charges
 
 ## 1. Présentation du client
-**Client fictif** : Vélocity Solutions est une entreprise spécialisée dans les solutions pour encourager l’utilisation du vélo en ville.
+**Client fictif** : Vélocity Solutions : entreprise spécialisée dans les solutions pour augmenter/encourager l’utilisation des vélos en ville.
 
 Elle a été choisie par la ville fictive de Cyclovia pour installer et gérer un réseau de parkings à vélos modernes et sécurisés.
 
