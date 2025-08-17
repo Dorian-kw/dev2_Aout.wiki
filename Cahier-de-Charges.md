@@ -3,9 +3,9 @@
 ## 1. Présentation du client
 **Client fictif** : Vélocity Solutions : entreprise spécialisée dans les solutions pour augmenter/encourager l’utilisation des vélos en ville.
 
-Elle a été choisie par la ville fictive de Cyclovia pour installer et gérer un réseau de parkings à vélos modernes et sécurisés.
+Elle a été choisie par la ville de Cyclovia pour installer et gérer un réseau de parkings à vélos modernes et bien sur sécurisés.
 
-La ville souhaite offrir à ses habitants un service qui facilite le stationnement des vélos, tout en limitant les risques de vol et de dégradation.
+La ville souhaite offrir à tous ses habitants un service qui aide au stationnement des vélos, tout en limitant les risques de vol et de dégradation.
 
 ## 2. Présentation du Contexte du Projet
 Ces dernières années, de plus en plus d’habitants de Cyclovia se déplacent à vélo.
