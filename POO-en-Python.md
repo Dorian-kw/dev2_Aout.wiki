@@ -2,6 +2,19 @@
 
 Petit code montrant plusieurs principes de la **Programmation Orientée Objet (POO)** en Python :
 
+Classe et objet, avec Animal, Zoo, etc.
+
+Constructeur et attributs d’instance avec nom, age, _regime_alimentaire.
+
+Encapsulation avec l’attribut protégé.
+
+Méthodes d’instance comme manger ou crier.
+
+Héritage des classes animales.
+
+Polymorphisme avec la méthode crier redéfinie différemment.
+
+Composition avec le zoo qui contient plusieurs animaux. »
 ## Code
 
 ```python
