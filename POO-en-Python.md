@@ -2,16 +2,6 @@
 
 Petit code montrant plusieurs principes de la **Programmation Orientée Objet (POO)** en Python :
 
-- Classe et objet  
-- Attributs d’instance et constructeur (`__init__`)  
-- Méthodes d’instance  
-- Encapsulation (attribut protégé avec `_`)  
-- Héritage  
-- Polymorphisme (redéfinition de méthodes)  
-- Composition (un Zoo contient plusieurs Animaux)  
-
----
-
 ## Code
 
 ```python
