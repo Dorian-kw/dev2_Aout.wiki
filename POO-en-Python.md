@@ -9,7 +9,7 @@ class Animal:
     def __init__(self, nom, age, regime_alimentaire):
         self.nom = nom
         self.age = age
-        self._regime_alimentaire = regime_alimentaire  # attribut protégé
+        self._regime_alimentaire = regime_alimentaire  
 
     def manger(self):
         return f"{self.nom} mange {self._regime_alimentaire}."
